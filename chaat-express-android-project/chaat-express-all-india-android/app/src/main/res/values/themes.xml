@@ -1,7 +1,7 @@
 <resources>
     <style name="Theme.ChaatExpress" parent="Theme.AppCompat.DayNight.NoActionBar">
         <item name="android:windowFullscreen">true</item>
-        <item name="android:statusBarColor">#2b180e</item>
-        <item name="android:navigationBarColor">#2b180e</item>
+        <item name="android:statusBarColor">#1b120c</item>
+        <item name="android:navigationBarColor">#1b120c</item>
     </style>
 </resources>
